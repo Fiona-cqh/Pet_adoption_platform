@@ -1,0 +1,9 @@
+
+{
+  "name": "毛孩子领养中心 - Pet Adoption Hub",
+  "description": "A comprehensive pet adoption platform featuring discovery, detailed pet profiles, a multi-step application process, and AI-powered chat assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
