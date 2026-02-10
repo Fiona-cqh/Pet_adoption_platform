@@ -24,7 +24,7 @@ const App: React.FC = () => {
 
   const [formData, setFormData] = useState<AdoptionFormData>({
     housing: '公寓',
-    experience: '有经验',
+    experience: '有经验的',
     time: 6,
     reason: '',
     fullName: '',
